@@ -213,6 +213,8 @@ function showNotification(message, type = 'info') {
         notification.style.transform = 'translateX(100%)';
         setTimeout(() => notification.remove(), 300);
     }, 5000);
+}
+
 function initializeNavigation() {
     const hamburger = document.querySelector('.hamburger');
     const navMenu = document.querySelector('.nav-menu');
@@ -860,5 +862,5 @@ function checkBrowserCompatibility() {
     }
 }
 
-// Initialize browser compatibility check
+// Initialize browser compatibility check  
 document.addEventListener('DOMContentLoaded', checkBrowserCompatibility);
