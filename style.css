@@ -13,8 +13,8 @@ html {
 body {
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
-    color: #000000;
-    background-color: #FFFFFF;
+    color: #FFFFFF;
+    background-color: #000000;
     overflow-x: hidden;
 }
 
@@ -24,13 +24,14 @@ body {
     --white: #FFFFFF;
     --silver: #C0C0C0;
     --black: #000000;
-    --light-gray: #f8f9fa;
-    --medium-gray: #6c757d;
-    --dark-gray: #343a40;
+    --light-gray: #1a1a1a;
+    --medium-gray: #b0b0b0;
+    --dark-gray: #2a2a2a;
+    --darker-gray: #0d0d0d;
     --transition: all 0.3s ease;
     --border-radius: 8px;
-    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    --box-shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.15);
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    --box-shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.4);
 }
 
 /* Container */
@@ -78,7 +79,7 @@ section {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(0, 0, 0, 0.95);
     backdrop-filter: blur(10px);
     z-index: 1000;
     padding: 1rem 0;
@@ -86,7 +87,7 @@ section {
 }
 
 .navbar.scrolled {
-    background: rgba(255, 255, 255, 0.98);
+    background: rgba(0, 0, 0, 0.98);
     box-shadow: var(--box-shadow);
 }
 
@@ -113,7 +114,7 @@ section {
 
 .nav-link {
     text-decoration: none;
-    color: var(--black);
+    color: var(--white);
     font-weight: 500;
     transition: var(--transition);
     position: relative;
@@ -278,7 +279,7 @@ section {
 
 /* About Section */
 .about {
-    background: var(--light-gray);
+    background: var(--darker-gray);
 }
 
 .about-content {
@@ -291,7 +292,7 @@ section {
     align-items: flex-start;
     margin-bottom: 3rem;
     padding: 2rem;
-    background: var(--white);
+    background: var(--dark-gray);
     border-radius: var(--border-radius);
     box-shadow: var(--box-shadow);
     transition: var(--transition);
@@ -329,6 +330,10 @@ section {
 }
 
 /* Services Section */
+.services {
+    background: var(--black);
+}
+
 .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
@@ -337,7 +342,7 @@ section {
 }
 
 .service-card {
-    background: var(--white);
+    background: var(--dark-gray);
     border-radius: var(--border-radius);
     overflow: hidden;
     box-shadow: var(--box-shadow);
@@ -426,7 +431,7 @@ section {
 
 /* Projects Section */
 .projects {
-    background: var(--light-gray);
+    background: var(--darker-gray);
 }
 
 .projects-carousel {
@@ -555,6 +560,10 @@ section {
 }
 
 /* Contact Section */
+.contact {
+    background: var(--black);
+}
+
 .contact-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -572,7 +581,7 @@ section {
     display: flex;
     align-items: flex-start;
     padding: 1.5rem;
-    background: var(--white);
+    background: var(--dark-gray);
     border-radius: var(--border-radius);
     box-shadow: var(--box-shadow);
     transition: var(--transition);
@@ -620,7 +629,7 @@ section {
 }
 
 .contact-form-container {
-    background: var(--white);
+    background: var(--dark-gray);
     padding: 2rem;
     border-radius: var(--border-radius);
     box-shadow: var(--box-shadow);
@@ -647,12 +656,13 @@ section {
 .form-group select,
 .form-group textarea {
     padding: 1rem;
-    border: 2px solid #e9ecef;
+    border: 2px solid #444444;
     border-radius: var(--border-radius);
     font-family: inherit;
     font-size: 1rem;
     transition: var(--transition);
-    background: var(--white);
+    background: var(--light-gray);
+    color: var(--white);
 }
 
 .form-group input:focus,
@@ -687,7 +697,7 @@ section {
 
 /* Footer */
 .footer {
-    background: var(--dark-gray);
+    background: var(--darker-gray);
     color: var(--white);
     padding: 3rem 0 1rem;
 }
@@ -805,7 +815,7 @@ section {
         left: -100%;
         top: 70px;
         flex-direction: column;
-        background: var(--white);
+        background: var(--black);
         width: 100%;
         text-align: center;
         transition: var(--transition);
@@ -889,6 +899,11 @@ section {
     .container {
         padding: 0 15px;
     }
+}
+
+/* Services Section Dark Theme */
+.services {
+    background: var(--black);
 }
 
 @media screen and (max-width: 480px) {
