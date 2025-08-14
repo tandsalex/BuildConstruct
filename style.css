@@ -103,7 +103,10 @@ section {
 .nav-logo h3 {
     color: var(--primary-blue);
     font-weight: 700;
-    font-size: 1.5rem;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 86, 163, 0.3);
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
 .nav-menu {
